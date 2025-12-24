@@ -16,7 +16,7 @@
 
 ## Результат
 
-![Screenshoot](./assets/task_1.png)
+![Screenshoot](./img/task_1.png)
 
 ## Завдання 2. Рекурсія. Створення фрактала "дерево Піфагора" за допомогою рекурсії
 
@@ -24,11 +24,11 @@
 фрактала "дерево Піфагора". Програма має візуалізувати фрактал "дерево
 Піфагора", і користувач повинен мати можливість вказати рівень рекурсії.
 
-![Screenshoot](./assets/image_1.png)
+![Screenshoot](./img/image_1.png)
 
 ## Результат
 
-![Screenshoot](./assets/task_2.png)
+![Screenshoot](./img/task_2.png)
 
 ## Завдання 3. Дерева, алгоритм Дейкстри
 
@@ -39,7 +39,7 @@
 
 ## Результат
 
-![Screenshoot](./assets/task_3.png)
+![Screenshoot](./img/task_3.png)
 
 ## Завдання 4. Візуалізація піраміди
 
@@ -101,7 +101,7 @@ root.right.left = Node(3)
 draw_tree(root)
 ```
 
-![Screenshoot](./assets/image_2.png)
+![Screenshoot](./img/image_2.png)
 
 Використовуючи як базу цей код, побудуйте функцію, що буде візуалізувати бінарну
 купу.
@@ -112,7 +112,7 @@ draw_tree(root)
 
 ## Результат
 
-![Screenshoot](./assets/task_4.png)
+![Screenshoot](./img/task_4.png)
 
 ## Завдання 5. Візуалізація обходу бінарного дерева
 
@@ -132,7 +132,7 @@ draw_tree(root)
 
 ## Результат
 
-![Screenshoot](./assets/task_5.png)
+![Screenshoot](./img/task_5.png)
 
 ## Завдання 6. Жадібні алгоритми та динамічне програмування
 
@@ -164,7 +164,7 @@ items = {
 
 ## Результат
 
-![Screenshoot](./assets/task_6.png)
+![Screenshoot](./img/task_6.png)
 
 ## Завдання 7. Використання методу Монте-Карло
 
@@ -182,7 +182,7 @@ items = {
 
 Таблиця ймовірностей сум при киданні двох кубиків виглядає наступним чином.
 
-![Screenshoot](./assets/image_3.png)
+![Screenshoot](./img/image_3.png)
 
 Порівняйте отримані за допомогою методу Монте-Карло результати з аналітичними
 розрахунками, наведеними в таблиці вище.
@@ -211,7 +211,7 @@ items = {
 | 11   | 5.55                      | 5.56                     |
 | 12   | 2.81                      | 2.78                     |
 
-![Screenshoot](./assets/task_7.png)
+![Screenshoot](./img/task_7.png)
 
 1. **Точність симуляції**:
 
